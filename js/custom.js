@@ -275,7 +275,8 @@ $(function(){
     $('a[href^="#"]').not('[href="#"]').on('click', function(event) {
       var href = $(this).attr('href');
       var $target = $(href);
-      if (!$target.length) return;
+      // Only scroll to page sections; let research popup anchors use Magnific Popup.
+      if (!$target.length || !$target.is('section')) return;
 
       event.preventDefault();
       var scrollToSection = function() {
