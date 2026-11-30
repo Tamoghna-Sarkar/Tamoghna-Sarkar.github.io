@@ -420,18 +420,55 @@
   <div class="spacer" data-height="15"></div>
   <p style="color:#bcb5d0; margin-bottom:24px;">Recent highlights from 2025 onward across awards, publications, internships, and ongoing research.</p>
   <style>
-    .news-card-2026 {background:#372c52;border:1px solid #5a4b78;border-radius:16px;padding:24px;height:100%;box-shadow:0 8px 25px rgba(16,10,31,.15);position:relative;overflow:hidden;}
-    .news-card-2026:after{content:"";position:absolute;bottom:0;left:0;right:0;height:3px;background:linear-gradient(90deg,#ff4c60,#6c6ce5,#44d7b6);}
-    .news-card-2026 h3{font-size:19px;line-height:1.3;margin:14px 0;color:#fff;}
-    .news-card-2026 p{font-size:14px;line-height:1.65;color:#ded9e8;}
-    .news-card-2026 .news-head{display:flex;justify-content:space-between;gap:12px;align-items:center;color:#bcb3d3;font-size:12px;}
-    .news-card-2026 .news-kind{font-size:10px;letter-spacing:.07em;text-transform:uppercase;border:1px solid #7a6c97;padding:5px 8px;border-radius:4px;color:#f6f0ff;font-weight:bold;}
-    .news-card-2026 .news-tag{display:inline-block;border:1px solid #76698f;color:#d9d2e8;border-radius:20px;padding:4px 9px;font-size:11px;margin:3px 4px 0 0;}
-    .news-grid-2026 > div{margin-bottom:22px;}
-    .news-feature-2026{margin-bottom:22px;}
-    @media(max-width:767px){.news-card-2026{padding:20px;}}
+    /* Match the original Latest News layout: muted plum cards, colored edge glows,
+       individually accented lower borders, small metadata pills and a wide JPL feature. */
+    #news .news-card-2026 {
+      --news-a:#ff4c60; --news-b:#44d7b6;
+      height:100%; min-height:282px; position:relative; overflow:hidden;
+      padding:25px 22px 23px;
+      background:
+        radial-gradient(ellipse at 10% 100%,rgba(68,215,182,.10),transparent 40%),
+        radial-gradient(ellipse at 96% 100%,rgba(255,76,144,.10),transparent 38%),
+        #3c3055;
+      border:1px solid rgba(180,163,207,.26);
+      border-radius:17px;
+      box-shadow:0 8px 25px rgba(17,10,36,.16);
+    }
+    #news .news-card-2026::after {
+      content:"";position:absolute;bottom:0;left:0;right:0;height:3px;
+      background:linear-gradient(90deg,var(--news-a),var(--news-b));
+      box-shadow:0 -2px 17px rgba(255,95,159,.20);
+    }
+    #news .news-grid-top > div:nth-child(1) .news-card-2026 {--news-a:#ff4c60;--news-b:#44d7b6;}
+    #news .news-grid-top > div:nth-child(2) .news-card-2026 {--news-a:#ff4c90;--news-b:#4cb8ed;}
+    #news .news-grid-top > div:nth-child(3) .news-card-2026 {--news-a:#ff4c60;--news-b:#ffab40;}
+    #news .news-feature-2026 .news-card-2026 {--news-a:#ff6c70;--news-b:#42c8ad;min-height:0;padding:24px 25px;}
+    #news .news-grid-bottom > div:nth-child(1) .news-card-2026 {--news-a:#ff4c60;--news-b:#ffab40;}
+    #news .news-grid-bottom > div:nth-child(2) .news-card-2026 {--news-a:#aa7af9;--news-b:#44d7b6;}
+    #news .news-grid-bottom > div:nth-child(3) .news-card-2026 {--news-a:#ff4c90;--news-b:#44d7b6;}
+    #news .news-card-2026 h3 {font-size:20px;line-height:1.34;margin:17px 0 16px;color:#fff;font-weight:700;}
+    #news .news-card-2026 p {font-size:13px;line-height:1.7;color:#e2deeb;margin-bottom:13px;}
+    #news .news-card-2026 a {color:#f9b4cf;text-decoration:underline;}
+    #news .news-card-2026 .news-head {display:flex;justify-content:space-between;align-items:center;gap:10px;color:#c5bdd5;font-size:11px;line-height:1.45;}
+    #news .news-card-2026 .news-kind {
+      color:#fff;font-size:9px;font-weight:800;letter-spacing:.055em;
+      text-transform:uppercase;background:rgba(237,222,255,.11);
+      border:1px solid rgba(233,217,255,.19);border-radius:99px;padding:5px 8px;
+    }
+    #news .news-card-2026 .news-tag {
+      display:inline-block;color:#d8d1e6;font-size:10px;line-height:1.35;
+      border:1px solid rgba(222,206,244,.32);background:rgba(255,255,255,.025);
+      border-radius:18px;padding:5px 9px;margin:4px 5px 0 0;
+    }
+    #news .news-grid-2026 > div {margin-bottom:22px;}
+    #news .news-feature-2026 {margin-bottom:22px;}
+    @media (max-width:767px) {
+      #news .news-card-2026 {padding:21px 20px;min-height:0;}
+      #news .news-feature-2026 .news-card-2026 {padding:21px 20px;}
+      #news .news-card-2026 h3 {font-size:19px;}
+    }
   </style>
-  <div class="row news-grid-2026">
+  <div class="row news-grid-2026 news-grid-top">
    <div class="col-md-4"><div class="news-card-2026">
     <div class="news-head"><span class="news-kind">Google Student Researcher</span><span>November 2026</span></div>
     <h3>Google Student Researcher: Team Matching</h3>
@@ -458,7 +495,7 @@
    <p>Selected and invited to join NASA Jet Propulsion Laboratory as a Visiting Research Student. The proposed research concerned generative test design and validation for mission-control systems.</p>
    <span class="news-tag">NASA JPL</span><span class="news-tag">Visiting Research Student</span><span class="news-tag">Selection &amp; Invitation</span>
   </div></div>
-  <div class="row news-grid-2026">
+  <div class="row news-grid-2026 news-grid-bottom">
    <div class="col-md-4"><div class="news-card-2026">
     <div class="news-head"><span class="news-kind">Award</span><span>2025</span></div>
     <h3>Confluent Kafka PhD Fellowship</h3>
