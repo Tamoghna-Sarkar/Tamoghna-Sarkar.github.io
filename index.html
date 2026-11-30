@@ -345,24 +345,25 @@
 					</div>
 
 										<style>
-/* Compact but always-visible prior appointments: no credentials hidden in a dropdown. */
-#experience .earlier-heading {margin:24px 0 12px 23px;color:#FFD15C;font-size:14px;font-weight:700;}
-#experience .earlier-grid {margin-left:23px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;}
-#experience .earlier-card {background:rgba(255,255,255,.035);border:1px solid rgba(255,209,92,.20);border-radius:9px;padding:12px 12px 10px;min-width:0;}
-#experience .earlier-date {display:block;color:#bbb1cd;font-size:11px;margin:0 0 4px;}
-#experience .earlier-role {display:block;color:#fff;font-size:12px;font-weight:700;line-height:1.4;overflow-wrap:anywhere;}
-#experience .earlier-detail {font-size:11px;color:#d1cbdc;line-height:1.5;margin:6px 0 0;}
-@media(max-width:991px) {#experience .earlier-grid {grid-template-columns:1fr;}}
-@media(min-width:992px) and (max-width:1199px) {#experience .earlier-grid {grid-template-columns:1fr;}}
+/* Readable full-width, always-visible earlier experience list. */
+#experience .earlier-heading {margin:23px 0 13px 23px;color:#FFD15C;font-size:16px;font-weight:700;line-height:1.4;}
+#experience .earlier-list {margin-left:23px;display:flex;flex-direction:column;gap:0;}
+#experience .earlier-entry {padding:13px 4px 13px 13px;border-left:2px solid rgba(255,209,92,.55);border-bottom:1px solid rgba(255,255,255,.11);}
+#experience .earlier-entry:last-child {border-bottom:0;}
+#experience .earlier-org {display:block;color:#fff;font-size:16px;font-weight:700;line-height:1.35;overflow-wrap:normal;word-break:normal;}
+#experience .earlier-role {display:block;color:#e9e3f2;font-size:13px;line-height:1.5;margin:4px 0 2px;}
+#experience .earlier-date {display:block;color:#c6b9d6;font-size:12px;line-height:1.5;}
+#experience .earlier-detail {color:#d3cde0;font-size:13px;line-height:1.55;margin:6px 0 0;}
+@media(max-width:767px) {#experience .earlier-heading,#experience .earlier-list {margin-left:8px;}#experience .earlier-org{font-size:15px;}}
 </style>
 <h4 class="earlier-heading">Earlier Research &amp; Engineering Experience</h4>
-<div class="earlier-grid">
-<div class="earlier-card"><span class="earlier-date">Oct 2020 - Aug 2021</span><span class="earlier-role">ML Engineer & Founding Member@<span class="org-name">Bharat Ventures</span>, <span class="org-name">IIM~A</span>, India</span><p class="earlier-detail">Developed recommendation engines and user-metadata aggregation using ML, GraphDB, and GraphQL.</p></div>
-<div class="earlier-card"><span class="earlier-date">Nov 2020 - May 2021</span><span class="earlier-role">Embedded IoT-Edge ML Researcher@<span class="org-name">Ixana.ai</span> (formerly Quasistatics), West Lafayette, USA</span><p class="earlier-detail">Built low-power embedded ML prototypes, including barcode detection and on-device inference for constrained microcontrollers.</p></div>
-<div class="earlier-card"><span class="earlier-date">Sept 2020 - May 2021</span><span class="earlier-role">Research Assistant(IoT Networks, Fog Computing, Edge-ML)@<span class="org-name">Cognitive and AI Lab</span>, <span class="org-name">Jadavpur University</span>, Kolkata, India</span><p class="earlier-detail">Studied cloud–fog architectures for industrial IoT data and optimization of communication and inference latency.</p></div>
-<div class="earlier-card"><span class="earlier-date">May 2020 - Aug 2020</span><span class="earlier-role">IoT & Distributed Computing Research@<span class="org-name">IIT~Kharagpur</span>, India</span><p class="earlier-detail">Developed demand-driven distribution of transfer-learning models across fog nodes for industrial IoT; contributed to MAGNUM research.</p></div>
-<div class="earlier-card"><span class="earlier-date">Jan 2019 - May 2019</span><span class="earlier-role">ML-IoT Research@<span class="org-name">UC Berkeley EECS</span>, USA</span><p class="earlier-detail">Prototyped low-power sports-monitoring wearables using biosensors and on-device analytics.</p></div>
-<div class="earlier-card"><span class="earlier-date">Aug 2017 - May 2020</span><span class="earlier-role">IoT Researcher@<span class="org-name">NextTech Lab</span>, <span class="org-name">SRM IST</span>, India</span><p class="earlier-detail">Worked on IoT and embedded systems prototypes, including wearable sensing and edge-computing projects.</p></div>
+<div class="earlier-list">
+  <div class="earlier-entry"><span class="earlier-org">Bharat Ventures · IIM Ahmedabad</span><span class="earlier-role">ML Engineer & Founding Member</span><span class="earlier-date">Oct 2020 - Aug 2021</span><p class="earlier-detail">Developed recommendation engines and user-metadata aggregation using ML, GraphDB, and GraphQL.</p></div>
+  <div class="earlier-entry"><span class="earlier-org">Ixana (formerly Quasistatics)</span><span class="earlier-role">Embedded IoT & Edge ML Researcher</span><span class="earlier-date">Nov 2020 - May 2021</span><p class="earlier-detail">Built low-power embedded ML prototypes, including barcode detection and on-device inference for constrained microcontrollers.</p></div>
+  <div class="earlier-entry"><span class="earlier-org">Jadavpur University · Cognitive and AI Lab</span><span class="earlier-role">Research Assistant · IoT, Fog Computing & Edge ML</span><span class="earlier-date">Sept 2020 - May 2021</span><p class="earlier-detail">Studied cloud–fog architectures for industrial IoT data and optimization of communication and inference latency.</p></div>
+  <div class="earlier-entry"><span class="earlier-org">IIT Kharagpur</span><span class="earlier-role">Researcher · IoT & Distributed Computing</span><span class="earlier-date">May 2020 - Aug 2020</span><p class="earlier-detail">Developed demand-driven distribution of transfer-learning models across fog nodes for industrial IoT; contributed to MAGNUM research.</p></div>
+  <div class="earlier-entry"><span class="earlier-org">UC Berkeley · EECS/CITRIS</span><span class="earlier-role">Research Intern · ML & IoT</span><span class="earlier-date">Jan 2019 - May 2019</span><p class="earlier-detail">Prototyped low-power sports-monitoring wearables using biosensors and on-device analytics.</p></div>
+  <div class="earlier-entry"><span class="earlier-org">NextTech Lab · SRM IST</span><span class="earlier-role">IoT Researcher</span><span class="earlier-date">Aug 2017 - May 2020</span><p class="earlier-detail">Worked on IoT and embedded systems prototypes, including wearable sensing and edge-computing projects.</p></div>
 </div>
 <!-- main line -->
 					<span class="line"></span>
