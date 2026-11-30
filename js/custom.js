@@ -270,14 +270,27 @@ $(function(){
     });
 
     /*=========================================================================
-     One Page Scroll with jQuery
+     One Page Scroll, accounting for the fixed header and collapsed mobile nav
      =========================================================================*/
-    $('a[href^="#"]:not([href="#"]').on('click', function(event) {
-      var $anchor = $(this);
-      $('html, body').stop().animate({
-        scrollTop: $($anchor.attr('href')).offset().top
-      }, 800, 'easeInOutQuad');
+    $('a[href^="#"]').not('[href="#"]').on('click', function(event) {
+      var href = $(this).attr('href');
+      var $target = $(href);
+      if (!$target.length) return;
+
       event.preventDefault();
+      var scrollToSection = function() {
+        var headerHeight = $('.desktop-header-3.fixed-top').outerHeight() || 0;
+        var destination = Math.max(0, $target.offset().top - headerHeight - 12);
+        $('html, body').stop(true).animate({ scrollTop: destination }, 550, 'easeInOutQuad');
+      };
+
+      var $mobileMenu = $('#navbarNavDropdown');
+      if ($mobileMenu.hasClass('show') && $(this).closest('#navbarNavDropdown').length) {
+        $mobileMenu.one('hidden.bs.collapse', scrollToSection);
+        $mobileMenu.collapse('hide');
+      } else {
+        scrollToSection();
+      }
     });
 
     /*=========================================================================
