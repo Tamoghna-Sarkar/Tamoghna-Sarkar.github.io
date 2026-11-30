@@ -420,71 +420,48 @@
   <div class="spacer" data-height="15"></div>
   <p style="color:#bcb5d0; margin-bottom:24px;">Recent highlights from 2025 onward across awards, publications, internships, and ongoing research.</p>
   <style>
-    /* Match the original Latest News layout: muted plum cards, colored edge glows,
-       individually accented lower borders, small metadata pills and a wide JPL feature. */
+    /* News uses the same card language as Selected Research & Systems, in a more compact form. */
+    #news .news-grid-2026 > div {margin-bottom:18px;}
+    #news .news-feature-2026 {margin-bottom:18px;}
     #news .news-card-2026 {
-      --news-a:#ff4c60; --news-b:#44d7b6;
-      height:100%; min-height:282px; position:relative; overflow:hidden;
-      padding:25px 22px 23px;
-      background:
-        radial-gradient(ellipse at 10% 100%,rgba(68,215,182,.10),transparent 40%),
-        radial-gradient(ellipse at 96% 100%,rgba(255,76,144,.10),transparent 38%),
-        #3c3055;
-      border:1px solid rgba(180,163,207,.26);
-      border-radius:17px;
-      box-shadow:0 8px 25px rgba(17,10,36,.16);
+      height:100%; min-height:205px; padding:20px 22px;
+      border-radius:9px; background:#302747;
+      border:0; border-top:3px solid #FFD15C;
+      box-shadow:0 8px 25px rgba(16,10,31,.15);
     }
-    #news .news-card-2026::after {
-      content:"";position:absolute;bottom:0;left:0;right:0;height:3px;
-      background:linear-gradient(90deg,var(--news-a),var(--news-b));
-      box-shadow:0 -2px 17px rgba(255,95,159,.20);
-    }
-    #news .news-grid-top > div:nth-child(1) .news-card-2026 {--news-a:#ff4c60;--news-b:#44d7b6;}
-    #news .news-grid-top > div:nth-child(2) .news-card-2026 {--news-a:#ff4c90;--news-b:#4cb8ed;}
-    #news .news-grid-top > div:nth-child(3) .news-card-2026 {--news-a:#ff4c60;--news-b:#ffab40;}
-    #news .news-feature-2026 .news-card-2026 {--news-a:#ff6c70;--news-b:#42c8ad;min-height:0;padding:24px 25px;}
-    #news .news-grid-bottom > div:nth-child(1) .news-card-2026 {--news-a:#ff4c60;--news-b:#ffab40;}
-    #news .news-grid-bottom > div:nth-child(2) .news-card-2026 {--news-a:#aa7af9;--news-b:#44d7b6;}
-    #news .news-grid-bottom > div:nth-child(3) .news-card-2026 {--news-a:#ff4c90;--news-b:#44d7b6;}
-    #news .news-card-2026 h3 {font-size:20px;line-height:1.34;margin:17px 0 16px;color:#fff;font-weight:700;}
-    #news .news-card-2026 p {font-size:13px;line-height:1.7;color:#e2deeb;margin-bottom:13px;}
-    #news .news-card-2026 a {color:#f9b4cf;text-decoration:underline;}
-    #news .news-card-2026 .news-head {display:flex;justify-content:space-between;align-items:center;gap:10px;color:#c5bdd5;font-size:11px;line-height:1.45;}
-    #news .news-card-2026 .news-kind {
-      color:#fff;font-size:9px;font-weight:800;letter-spacing:.055em;
-      text-transform:uppercase;background:rgba(237,222,255,.11);
-      border:1px solid rgba(233,217,255,.19);border-radius:99px;padding:5px 8px;
-    }
-    #news .news-card-2026 .news-tag {
-      display:inline-block;color:#d8d1e6;font-size:10px;line-height:1.35;
-      border:1px solid rgba(222,206,244,.32);background:rgba(255,255,255,.025);
-      border-radius:18px;padding:5px 9px;margin:4px 5px 0 0;
-    }
-    #news .news-grid-2026 > div {margin-bottom:22px;}
-    #news .news-feature-2026 {margin-bottom:22px;}
-    @media (max-width:767px) {
-      #news .news-card-2026 {padding:21px 20px;min-height:0;}
-      #news .news-feature-2026 .news-card-2026 {padding:21px 20px;}
-      #news .news-card-2026 h3 {font-size:19px;}
-    }
+    #news .news-grid-top > div:nth-child(1) .news-card-2026 {border-top-color:#FFD15C;}
+    #news .news-grid-top > div:nth-child(2) .news-card-2026 {border-top-color:#6C6CE5;}
+    #news .news-grid-top > div:nth-child(3) .news-card-2026 {border-top-color:#FF4C60;}
+    #news .news-feature-2026 .news-card-2026 {border-top-color:#44D7B6;min-height:0;}
+    #news .news-grid-bottom > div:nth-child(1) .news-card-2026 {border-top-color:#FFD15C;}
+    #news .news-grid-bottom > div:nth-child(2) .news-card-2026 {border-top-color:#6C6CE5;}
+    #news .news-grid-bottom > div:nth-child(3) .news-card-2026 {border-top-color:#FF4C60;}
+    #news .news-head {display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;color:#c4bed0;font-size:11px;}
+    #news .news-kind {display:inline-block;background:rgba(255,209,92,.12);border:1px solid #FFD15C;color:#FFD15C;border-radius:20px;padding:4px 9px;font-size:10px;font-weight:700;line-height:1.3;text-transform:uppercase;letter-spacing:.025em;}
+    #news .news-card-2026 h3 {font-size:18px;line-height:1.3;margin:13px 0 9px;color:#fff;}
+    #news .news-card-2026 p {color:#dad6e3;font-size:13px;line-height:1.55;margin:0 0 10px;}
+    #news .news-tag {display:inline-block;color:#cfc9df;background:rgba(255,255,255,.045);border:1px solid #686078;border-radius:20px;padding:3px 8px;font-size:10px;line-height:1.4;margin:3px 4px 0 0;}
+    #news .news-card-2026 a {color:#FFD15C;}
+    #news .news-feature-2026 .news-card-2026 h3 {margin-bottom:7px;}
+    @media(max-width:767px) {#news .news-card-2026{min-height:0;padding:18px 20px;}}
   </style>
   <div class="row news-grid-2026 news-grid-top">
    <div class="col-md-4"><div class="news-card-2026">
     <div class="news-head"><span class="news-kind">Google Student Researcher</span><span>November 2026</span></div>
     <h3>Google Student Researcher: Team Matching</h3>
-    <p>Passed the Google Student Researcher research interviews. Application is active for team matching, with interests in networking, distributed systems, and ML serving.</p>
+    <p>Passed research interviews; currently seeking a Google Student Researcher team match in systems, networking, or ML serving.</p>
     <span class="news-tag">Google</span><span class="news-tag">Team Matching</span>
    </div></div>
    <div class="col-md-4"><div class="news-card-2026">
     <div class="news-head"><span class="news-kind">Research Internship</span><span>Summer '26</span></div>
     <h3>Piris Labs PhD Research Intern (LLM Inference Systems)</h3>
-    <p>Completed a PhD research internship at Piris Labs in San Francisco, focusing on LLM inference serving, optimization, and model infrastructure.</p>
+    <p>Researched LLM inference serving and optimization, improving throughput on large-model workloads.</p>
     <span class="news-tag">Piris Labs</span><span class="news-tag">LLM Inference</span><span class="news-tag">SGLang</span>
    </div></div>
    <div class="col-md-4"><div class="news-card-2026">
     <div class="news-head"><span class="news-kind">Publication</span><span>2026</span></div>
     <h3>Joint Network-and-Server Congestion in Multi-Source Traffic Allocation</h3>
-    <p>Accepted at IEEE/ACM WiOpt 2026. The paper develops a convex formulation and price-based decentralized approach to joint network and server congestion.</p>
+    <p>WiOpt 2026 paper on joint network-and-server congestion and decentralized traffic allocation.</p>
     <p><a href="https://arxiv.org/pdf/2602.03246" target="_blank" rel="noopener">Read the paper</a></p>
     <span class="news-tag">WiOpt 2026</span><span class="news-tag">Optimization</span>
    </div></div>
@@ -492,26 +469,26 @@
   <div class="news-feature-2026"><div class="news-card-2026">
    <div class="news-head"><span class="news-kind">Invitation &amp; Selection</span><span>Summer '26</span></div>
    <h3>NASA JPL Visiting Research Student</h3>
-   <p>Selected and invited to join NASA Jet Propulsion Laboratory as a Visiting Research Student. The proposed research concerned generative test design and validation for mission-control systems.</p>
+   <p>Selected and invited as a Visiting Research Student at NASA Jet Propulsion Laboratory.</p>
    <span class="news-tag">NASA JPL</span><span class="news-tag">Visiting Research Student</span><span class="news-tag">Selection &amp; Invitation</span>
   </div></div>
   <div class="row news-grid-2026 news-grid-bottom">
    <div class="col-md-4"><div class="news-card-2026">
     <div class="news-head"><span class="news-kind">Award</span><span>2025</span></div>
     <h3>Confluent Kafka PhD Fellowship</h3>
-    <p>Selected as a Confluent Kafka PhD Fellow, recognizing doctoral research in distributed streaming, networking, and infrastructure.</p>
+    <p>Selected for the Confluent Kafka PhD Fellowship in distributed systems research.</p>
     <span class="news-tag">Fellowship</span><span class="news-tag">Distributed Systems</span>
    </div></div>
    <div class="col-md-4"><div class="news-card-2026">
     <div class="news-head"><span class="news-kind">Research</span><span>2025–Present</span></div>
     <h3>Personalized Federated Learning</h3>
-    <p>Exploring personalized federated learning and communication-aware coordination in distributed network settings.</p>
+    <p>Research exploring personalized federated learning and communication-aware coordination.</p>
     <span class="news-tag">Federated Learning</span><span class="news-tag">Distributed ML</span>
    </div></div>
    <div class="col-md-4"><div class="news-card-2026">
     <div class="news-head"><span class="news-kind">Research Internship</span><span>Summer 2025</span></div>
     <h3>Confluent Research Internship</h3>
-    <p>Researched network-aware Kafka routing across cloud availability zones, addressing latency, broker load, and traffic cost.</p>
+    <p>Researched network-aware Kafka routing across cloud availability zones.</p>
     <span class="news-tag">Kafka</span><span class="news-tag">Cloud Systems</span>
    </div></div>
   </div>
