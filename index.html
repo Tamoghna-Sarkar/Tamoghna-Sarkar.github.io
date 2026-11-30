@@ -344,28 +344,7 @@
 						</div>
 					</div>
 
-										<style>
-/* Readable full-width, always-visible earlier experience list. */
-#experience .earlier-heading {margin:23px 0 13px 23px;color:#FFD15C;font-size:16px;font-weight:700;line-height:1.4;}
-#experience .earlier-list {margin-left:23px;display:flex;flex-direction:column;gap:0;}
-#experience .earlier-entry {padding:13px 4px 13px 13px;border-left:2px solid rgba(255,209,92,.55);border-bottom:1px solid rgba(255,255,255,.11);}
-#experience .earlier-entry:last-child {border-bottom:0;}
-#experience .earlier-org {display:block;color:#fff;font-size:16px;font-weight:700;line-height:1.35;overflow-wrap:normal;word-break:normal;}
-#experience .earlier-role {display:block;color:#e9e3f2;font-size:13px;line-height:1.5;margin:4px 0 2px;}
-#experience .earlier-date {display:block;color:#c6b9d6;font-size:12px;line-height:1.5;}
-#experience .earlier-detail {color:#d3cde0;font-size:13px;line-height:1.55;margin:6px 0 0;}
-@media(max-width:767px) {#experience .earlier-heading,#experience .earlier-list {margin-left:8px;}#experience .earlier-org{font-size:15px;}}
-</style>
-<h4 class="earlier-heading">Earlier Research &amp; Engineering Experience</h4>
-<div class="earlier-list">
-  <div class="earlier-entry"><span class="earlier-org">Bharat Ventures · IIM Ahmedabad</span><span class="earlier-role">ML Engineer & Founding Member</span><span class="earlier-date">Oct 2020 - Aug 2021</span><p class="earlier-detail">Developed recommendation engines and user-metadata aggregation using ML, GraphDB, and GraphQL.</p></div>
-  <div class="earlier-entry"><span class="earlier-org">Ixana (formerly Quasistatics)</span><span class="earlier-role">Embedded IoT & Edge ML Researcher</span><span class="earlier-date">Nov 2020 - May 2021</span><p class="earlier-detail">Built low-power embedded ML prototypes, including barcode detection and on-device inference for constrained microcontrollers.</p></div>
-  <div class="earlier-entry"><span class="earlier-org">Jadavpur University · Cognitive and AI Lab</span><span class="earlier-role">Research Assistant · IoT, Fog Computing & Edge ML</span><span class="earlier-date">Sept 2020 - May 2021</span><p class="earlier-detail">Studied cloud–fog architectures for industrial IoT data and optimization of communication and inference latency.</p></div>
-  <div class="earlier-entry"><span class="earlier-org">IIT Kharagpur</span><span class="earlier-role">Researcher · IoT & Distributed Computing</span><span class="earlier-date">May 2020 - Aug 2020</span><p class="earlier-detail">Developed demand-driven distribution of transfer-learning models across fog nodes for industrial IoT; contributed to MAGNUM research.</p></div>
-  <div class="earlier-entry"><span class="earlier-org">UC Berkeley · EECS/CITRIS</span><span class="earlier-role">Research Intern · ML & IoT</span><span class="earlier-date">Jan 2019 - May 2019</span><p class="earlier-detail">Prototyped low-power sports-monitoring wearables using biosensors and on-device analytics.</p></div>
-  <div class="earlier-entry"><span class="earlier-org">NextTech Lab · SRM IST</span><span class="earlier-role">IoT Researcher</span><span class="earlier-date">Aug 2017 - May 2020</span><p class="earlier-detail">Worked on IoT and embedded systems prototypes, including wearable sensing and edge-computing projects.</p></div>
-</div>
-<!-- main line -->
+										<!-- main line -->
 					<span class="line"></span>
 
 				</div>
@@ -373,6 +352,30 @@
 			</div>
 
 		</div>
+
+    <!-- Full-width earlier appointments below both academic and recent work timelines -->
+    <div class="earlier-experience-wide bg-dark rounded shadow-dark" aria-labelledby="earlier-experience-title">
+      <h3 id="earlier-experience-title">Earlier Research &amp; Engineering Experience</h3>
+      <div class="earlier-experience-grid">
+        <div class="earlier-experience-item"><span class="earlier-institution">Bharat Ventures · IIM Ahmedabad</span><span class="earlier-position">ML Engineer &amp; Founding Member</span><span class="earlier-period">Oct 2020 - Aug 2021</span></div>
+        <div class="earlier-experience-item"><span class="earlier-institution">Ixana (formerly Quasistatics)</span><span class="earlier-position">Embedded IoT &amp; Edge ML Researcher</span><span class="earlier-period">Nov 2020 - May 2021</span></div>
+        <div class="earlier-experience-item"><span class="earlier-institution">Jadavpur University · Cognitive and AI Lab</span><span class="earlier-position">Research Assistant · IoT, Fog Computing &amp; Edge ML</span><span class="earlier-period">Sept 2020 - May 2021</span></div>
+        <div class="earlier-experience-item"><span class="earlier-institution">IIT Kharagpur</span><span class="earlier-position">Researcher · IoT &amp; Distributed Computing</span><span class="earlier-period">May 2020 - Aug 2020</span></div>
+        <div class="earlier-experience-item"><span class="earlier-institution">UC Berkeley · EECS/CITRIS</span><span class="earlier-position">Research Intern · ML &amp; IoT</span><span class="earlier-period">Jan 2019 - May 2019</span></div>
+        <div class="earlier-experience-item"><span class="earlier-institution">NextTech Lab · SRM IST</span><span class="earlier-position">IoT Researcher</span><span class="earlier-period">Aug 2017 - May 2020</span></div>
+      </div>
+    </div>
+    <style>
+      #experience .earlier-experience-wide {margin:25px 0 0;padding:24px 28px;border-top:3px solid #FFD15C;}
+      #experience .earlier-experience-wide h3 {font-size:19px;color:#FFD15C;font-weight:700;margin:0 0 18px;line-height:1.4;}
+      #experience .earlier-experience-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:27px;row-gap:20px;}
+      #experience .earlier-experience-item {min-width:0;border-left:2px solid rgba(255,209,92,.5);padding-left:14px;}
+      #experience .earlier-institution {display:block;color:#fff;font-size:15px;font-weight:700;line-height:1.45;}
+      #experience .earlier-position {display:block;color:#ded8e9;font-size:13px;line-height:1.45;margin-top:4px;}
+      #experience .earlier-period {display:block;color:#bfb6d0;font-size:12px;line-height:1.45;margin-top:4px;}
+      @media (max-width:991px) {#experience .earlier-experience-grid {grid-template-columns:repeat(2,minmax(0,1fr));}}
+      @media (max-width:575px) {#experience .earlier-experience-wide {padding:21px 18px;}#experience .earlier-experience-grid {grid-template-columns:1fr;row-gap:16px;}}
+    </style>
 
 	</div>
 </section>
