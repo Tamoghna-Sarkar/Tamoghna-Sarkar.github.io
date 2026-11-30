@@ -116,8 +116,12 @@
 				<!-- buttons -->
 				<div class="mt-4">
 					<a href="#contact" class="btn btn-default">Ping!</a>
-					
 				</div>
+				<p class="research-open-call" style="max-width:710px;margin:22px auto 0;line-height:1.65;">
+					<span style="display:block;color:#FFD15C;font-family:Georgia,'Times New Roman',serif;font-style:italic;font-size:clamp(18px,2.5vw,25px);font-weight:700;">The next chapter starts with a conversation.</span>
+					<strong style="display:block;color:#fff;font-size:clamp(13px,1.6vw,17px);margin-top:7px;">Seeking postdoctoral positions and research internships starting Summer 2027.</strong>
+					<span style="display:block;color:#ded9e8;font-size:14px;margin-top:4px;">Open to visiting research collaborations in distributed systems, networking, optimization, and ML systems. <a href="mailto:tsarkar@usc.edu" style="color:#FF91B5;text-decoration:underline;">Get in touch.</a></span>
+				</p>
 			</div>
 			
 			<!-- scroll down mouse wheel -->
@@ -259,6 +263,12 @@
   </style>
   <div class="row news-grid-2026">
    <div class="col-md-4"><div class="news-card-2026">
+    <div class="news-head"><span class="news-kind">Google Student Researcher</span><span>November 2026</span></div>
+    <h3>Google Student Researcher: Team Matching</h3>
+    <p>Passed the Google Student Researcher research interviews. Application is active for team matching, with interests in networking, distributed systems, and ML serving.</p>
+    <span class="news-tag">Google</span><span class="news-tag">Team Matching</span>
+   </div></div>
+   <div class="col-md-4"><div class="news-card-2026">
     <div class="news-head"><span class="news-kind">Research Internship</span><span>Summer '26</span></div>
     <h3>Piris Labs PhD Research Intern (LLM Inference Systems)</h3>
     <p>Completed a PhD research internship at Piris Labs in San Francisco, focusing on LLM inference serving, optimization, and model infrastructure.</p>
@@ -271,12 +281,6 @@
     <p><a href="https://arxiv.org/pdf/2602.03246" target="_blank" rel="noopener">Read the paper</a></p>
     <span class="news-tag">WiOpt 2026</span><span class="news-tag">Optimization</span>
    </div></div>
-   <div class="col-md-4"><div class="news-card-2026">
-    <div class="news-head"><span class="news-kind">Award</span><span>2025</span></div>
-    <h3>Confluent Kafka PhD Fellowship</h3>
-    <p>Selected as a Confluent Kafka PhD Fellow, recognizing doctoral research in distributed streaming, networking, and infrastructure.</p>
-    <span class="news-tag">Fellowship</span><span class="news-tag">Distributed Systems</span>
-   </div></div>
   </div>
   <div class="news-feature-2026"><div class="news-card-2026">
    <div class="news-head"><span class="news-kind">Invitation &amp; Selection</span><span>Summer '26</span></div>
@@ -286,10 +290,16 @@
   </div></div>
   <div class="row news-grid-2026">
    <div class="col-md-4"><div class="news-card-2026">
+    <div class="news-head"><span class="news-kind">Award</span><span>2025</span></div>
+    <h3>Confluent Kafka PhD Fellowship</h3>
+    <p>Selected as a Confluent Kafka PhD Fellow, recognizing doctoral research in distributed streaming, networking, and infrastructure.</p>
+    <span class="news-tag">Fellowship</span><span class="news-tag">Distributed Systems</span>
+   </div></div>
+   <div class="col-md-4"><div class="news-card-2026">
     <div class="news-head"><span class="news-kind">Research</span><span>2025–Present</span></div>
-    <h3>Research Discussions with CMU LIONS</h3>
-    <p>Exploring communication scheduling, reuse, and evaluation for collaborative LLM systems with Prof. Carlee Joe-Wong.</p>
-    <span class="news-tag">CMU</span><span class="news-tag">Networking</span>
+    <h3>Personalized Federated Learning</h3>
+    <p>Exploring personalized federated learning and communication-aware coordination in distributed network settings.</p>
+    <span class="news-tag">Federated Learning</span><span class="news-tag">Distributed ML</span>
    </div></div>
    <div class="col-md-4"><div class="news-card-2026">
     <div class="news-head"><span class="news-kind">Research Internship</span><span>Summer 2025</span></div>
@@ -297,16 +307,6 @@
     <p>Researched network-aware Kafka routing across cloud availability zones, addressing latency, broker load, and traffic cost.</p>
     <span class="news-tag">Kafka</span><span class="news-tag">Cloud Systems</span>
    </div></div>
-   <div class="col-md-4"><div class="news-card-2026">
-    <div class="news-head"><span class="news-kind">Google Student Researcher</span><span>November 2026</span></div>
-    <h3>Research Interviews Passed</h3>
-    <p>Passed the Google Student Researcher research interviews. Application is active for team matching, with interests in networking, distributed systems, and ML serving.</p>
-    <span class="news-tag">Google</span><span class="news-tag">Team Matching</span>
-   </div></div>
-  </div>
-  <div class="rounded bg-dark shadow-dark padding-30" style="margin-top:8px;border-left:3px solid #FFD15C;">
-   <strong style="color:#FFD15C;">Research opportunities</strong>
-   <p style="margin:9px 0 0;">Seeking postdoctoral opportunities beginning Summer 2027, and open to earlier visiting research collaborations or research internships in distributed systems, networking, and ML systems. <a href="mailto:tsarkar@usc.edu">Get in touch</a>.</p>
   </div>
  </div>
 </section>
@@ -728,6 +728,21 @@
 	  <h2 class="section-title wow fadeInUp">Publications</h2>
 	  <div class="spacer" data-height="60"></div>
 
+  <!-- Research in preparation displayed first. -->
+<!-- In-progress entries within the publications list, visually distinguished from published papers. -->
+  <div class="publication-item" style="border-left:4px solid #FF4C90;background:rgba(255,76,144,.08);border-radius:9px;padding:18px 22px;margin-top:30px;">
+   <p style="font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#FF91B5;margin-bottom:9px;">In Preparation</p>
+   <h3 class="publication-title">LoKI: A Unified Multi-Solver Framework for Producer-to-Leader Traffic Splitting in Kafka</h3>
+   <p class="publication-meta">Ongoing Kafka routing and systems evaluation</p>
+  </div>
+  <div class="publication-item" style="border-left:4px solid #FF4C90;background:rgba(255,76,144,.08);border-radius:9px;padding:18px 22px;">
+   <p style="font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#FF91B5;margin-bottom:9px;">In Preparation</p>
+   <h3 class="publication-title">Optimizing Resilience and Performance of Acoustic Localization Systems through Spatially Distributed Brokers in Battlefield Networks</h3>
+   <p class="publication-meta">Ongoing battlefield-networked sensing and acoustic localization research</p>
+  </div>
+
+  <!-- Peer-reviewed publications. -->
+
 <div class="publication-item">
 			<h3 class="publication-title">Joint Network-and-Server Congestion in Multi-Source Traffic Allocation: A Convex Formulation and Price-Based Decentralization</h3>
 			<p class="publication-meta">24th International Symposium on Modeling and Optimization in Mobile, Ad hoc, and Wireless Networks (IEEE/ACM WiOpt 2026), Columbus, Ohio, USA <span class="publication-venue">Conference</span>, <span class="publication-year">2026</span></p>
@@ -789,19 +804,7 @@
 	  </div>
 
 
-	  <!-- In-progress entries within the publications list, visually distinguished from published papers. -->
-  <div class="publication-item" style="border-left:4px solid #FF4C90;background:rgba(255,76,144,.08);border-radius:9px;padding:18px 22px;margin-top:30px;">
-   <p style="font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#FF91B5;margin-bottom:9px;">In Preparation</p>
-   <h3 class="publication-title">LoKI: A Unified Multi-Solver Framework for Producer-to-Leader Traffic Splitting in Kafka</h3>
-   <p class="publication-meta">Ongoing Kafka routing and systems evaluation</p>
-  </div>
-  <div class="publication-item" style="border-left:4px solid #FF4C90;background:rgba(255,76,144,.08);border-radius:9px;padding:18px 22px;">
-   <p style="font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#FF91B5;margin-bottom:9px;">In Preparation</p>
-   <h3 class="publication-title">Optimizing Resilience and Performance of Acoustic Localization Systems through Spatially Distributed Brokers in Battlefield Networks</h3>
-   <p class="publication-meta">Ongoing battlefield-networked sensing and acoustic localization research</p>
-  </div>
-
-  <!-- Add more Publication Items as needed -->
+	  <!-- Add more Publication Items as needed -->
   
 	</div>
   </section>
